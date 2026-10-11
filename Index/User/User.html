@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>月圆之夜 / Clubnight / 藏品协议</title>
+    <link rel="stylesheet" href="User.css">
+    <script src="User.js" defer></script>
+</head>
+<body>
+    <main class="shell">
+        <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>月圆之夜 / Clubnight</span></div><div class="top-actions"><button id="themeToggle" class="top-login">深色模式</button><button id="notificationTrigger" class="top-login">通知</button><button id="aboutTrigger" class="top-login">关于</button><button id="versionTrigger" class="top-login">版本</button><button id="loginTrigger" class="top-login">登录 / 注册</button><a id="adminLink" href="../Admin/admin.html">后台终端 ↗</a></div></header>
+        <section class="hero"><p class="eyebrow">COLLECTIVE SIGNAL / 07</p><h1>把未知<br><em>变成战力。</em></h1><p class="intro">输入你的社团代码，接入藏品协议，获取一枚来自数据深处的随机遗物。</p><p id="serverClosedNotice" class="status hidden" role="status">服务器尚未开服，目前仅开放关于、版本说明和通知查看。</p></section>
+        <section id="authPanel" class="modal-backdrop hidden"><div class="auth-panel"><button id="closeAuth" class="modal-close" aria-label="关闭">×</button><div class="auth-copy"><p class="eyebrow">IDENTITY PROTOCOL</p><h2>进入你的<br>收藏档案</h2><p class="muted">登录只需要用户名和密码。每次输入社团代码即可抽取对应藏品。</p></div><form id="authForm"><input id="username" type="text" placeholder="用户名" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required><input id="password" type="password" placeholder="密码 / 至少 6 位" autocomplete="current-password" required><div class="auth-actions"><button type="submit" id="loginButton">登录 <span>→</span></button><button type="button" id="registerButton" class="ghost">创建账号</button></div><p id="authStatus" class="status">首次进入？创建一个收藏档案。</p></form></div></section>
+        <section id="passwordPanel" class="modal-backdrop hidden"><div class="password-panel"><button id="closePassword" class="modal-close" aria-label="关闭">×</button><p class="eyebrow">ACCOUNT SECURITY</p><h2>修改<br><em>密码。</em></h2><form id="passwordForm"><input id="currentPassword" type="password" placeholder="当前密码" autocomplete="current-password" required><input id="newPassword" type="password" placeholder="新密码 / 至少 6 位" autocomplete="new-password" required><input id="confirmPassword" type="password" placeholder="确认新密码" autocomplete="new-password" required><button type="submit">更新密码 <span>→</span></button><p id="passwordStatus" class="status"></p></form></div></section>
+        <section id="notificationPanel" class="modal-backdrop hidden"><article class="notification-panel"><button id="closeNotification" class="modal-close" aria-label="关闭">×</button><p class="eyebrow">SIGNAL / NOTIFICATIONS</p><h2>最新<br><em>通知。</em></h2><div id="notificationList" class="notification-list"><p class="muted">正在读取通知……</p></div></article></section>
+        <section id="aboutPanel" class="modal-backdrop hidden"><article class="about-panel"><button id="closeAbout" class="modal-close" aria-label="关闭">×</button><p class="eyebrow">ABOUT / CLUBNIGHT</p><h2 id="aboutTitle">把社团记忆<br><em>收藏起来。</em></h2><div id="aboutBody" class="markdown-body">月圆之夜（Clubnight）是一个面向大学社团的数字藏品平台。输入社团代码，从专属概率池中抽取一枚遗物，建立属于你的收藏档案。</div><div class="about-grid"><div><strong>01</strong><span>登录或创建账号</span></div><div><strong>02</strong><span>接入社团代码</span></div><div><strong>03</strong><span>收集你的藏品</span></div></div><footer><span>CLUBNIGHT / v1.0</span><span>COLLECTIVE SIGNAL</span></footer></article></section>
+        <section id="versionPanel" class="modal-backdrop hidden"><article class="version-panel"><button id="closeVersion" class="modal-close" aria-label="关闭">×</button><p class="eyebrow">RELEASE NOTES / CLUBNIGHT</p><h2 id="versionTitle">版本<br><em>说明。</em></h2><div class="version-summary"><strong id="versionName">月圆之夜 / Clubnight</strong><span id="versionNumber">v1.0.0</span><span>管理员维护</span></div><div id="versionBody" class="version-copy markdown-body">当前版本提供社团代码接入、藏品抽取、个人收藏、管理员配置、数据备份恢复和深色模式。</div><p class="eyebrow version-history-label">VERSION HISTORY</p><div id="versionHistory" class="version-history"><p class="muted">正在读取版本历史……</p></div></article></section>
+        <section id="accountBar" class="account-bar hidden"><span>档案持有人 / <strong id="accountName"></strong> · <b>自由接入</b></span><span id="healthDisplay"></span><span class="account-actions"><button id="passwordTrigger">修改密码</button><button id="logoutButton">退出登录</button></span></section>
+        <section id="accessPanel" class="panel access-panel hidden"><label for="clubCode">本次抽取的社团代码</label><div class="input-row"><input id="clubCode" placeholder="例如 NEON-01" autocomplete="off"><button id="drawButton">接入并抽取 <span>→</span></button></div><p id="status" class="status">每次输入有效社团代码，获得该社团概率池中的藏品。</p></section>
+        <section id="collectionPanel" class="collection-panel hidden"><div class="section-head"><div><p class="eyebrow">PERSONAL ARCHIVE</p><h2>我的藏品</h2></div><span id="collectionCount" class="muted"></span></div><div id="collectionList" class="collection-list"></div></section>
+        <section id="relicSection" class="relic-layout hidden"><div id="relicCard" class="relic-card"></div></section>
+        <footer><span id="footerVersion">CLUBNIGHT / v1.0.0</span><span id="drawCount">尚未建立收藏档案</span></footer>
+    </main>
+</body>
+
+</html>

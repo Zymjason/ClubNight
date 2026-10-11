@@ -1,0 +1,219 @@
+{
+  "clubs": [
+    {
+      "id": "NEON-01",
+      "name": "霓虹社",
+      "description": "在城市电路中寻找下一枚传说。",
+      "active": false,
+      "relicWeights": {
+        "r1790941332582": 100
+      }
+    },
+    {
+      "id": "VOID-77",
+      "name": "虚空研究所",
+      "description": "观测未知，不惧失控。",
+      "active": false,
+      "relicWeights": {
+        "r1790941332582": 100
+      }
+    },
+    {
+      "id": "ARC-09",
+      "name": "弧光工坊",
+      "description": "把每一次碰撞变成能量。",
+      "active": false,
+      "relicWeights": {
+        "r1790941332582": 100
+      }
+    },
+    {
+      "id": "TEST",
+      "name": "测试社团",
+      "description": "",
+      "active": true,
+      "relicWeights": {
+        "r1790941332582": 100
+      }
+    }
+  ],
+  "relics": [
+    {
+      "id": "r1790941332582",
+      "name": "测试",
+      "type": "光",
+      "rarity": "普通",
+      "attack": 50,
+      "defense": 50,
+      "critRate": 5,
+      "dodgeRate": 5,
+      "recovery": 8,
+      "ability": "暂无特殊能力。",
+      "color": "cyan"
+    }
+  ],
+  "admins": [
+    {
+      "id": "admin-root",
+      "username": "Dustan",
+      "passwordHash": "e7c80218073aaf6942d5b2b636b44940c46dbb91b070dba820107311fd6ac0df",
+      "role": "superadmin",
+      "twoFactorEnabled": false
+    },
+    {
+      "id": "0c804557-e54a-4ced-af8c-919a05660bbf",
+      "username": "ZymJason",
+      "passwordHash": "9e6bb0c49e472640d2a78a2bf5d14301affc32389f1b4cd7c77618b3aac8015b",
+      "role": "e4b22403-ed93-44fd-8bc5-e650d787a793",
+      "twoFactorEnabled": true,
+      "createdAt": "2026-10-02T12:04:29.806Z",
+      "twoFactorSecret": "D5KI7A3ICE7SW4DQSG6WC5COWSK4VYPG"
+    }
+  ],
+  "users": [
+    {
+      "id": "19f62d75-97a9-44a4-81bb-1712d759f4c4",
+      "username": "test",
+      "passwordHash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+      "maxHealth": 100,
+      "health": 100,
+      "banned": false,
+      "createdAt": "2026-09-12T14:40:42.664Z"
+    }
+  ],
+  "draws": {
+    "88fc3d92-2bf3-422c-bcee-b6687cc5c700": [],
+    "19f62d75-97a9-44a4-81bb-1712d759f4c4": []
+  },
+  "siteContent": {
+    "about": {
+      "title": "把社团记忆收藏起来。",
+      "body": "月圆之夜（Clubnight）是一个面向大学社团的数字藏品平台。输入社团代码，从专属概率池中抽取一枚遗物，建立属于你的收藏档案。\n由Sourcenode™开发（Visual Basic code IDE，Copilt辅助）\n由Node.js®强力驱动",
+      "updatedAt": "2026-10-02T13:01:35.760Z"
+    },
+    "version": {
+      "name": "月圆之夜",
+      "englishName": "Clubnight",
+      "number": "0.0.9",
+      "title": "最后一个测试版",
+      "body": "·优化了管理员自定义功能\n·优化了服务器状态显示\n·项目可行性测试\n·撰写了版本说明\n~希望一切顺利~",
+      "updatedAt": "2026-10-02T12:36:17.088Z"
+    },
+    "versionHistory": [
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.1",
+        "title": "Hello World",
+        "body": "·这里是版本做的修改\n·编写了基本的操作逻辑\n·上线了基本的操作功能\n~这里是开发者说的话哦~",
+        "updatedAt": "2026-10-02T12:27:24.147Z",
+        "id": "d7f62efc-e97f-45ac-b6b2-253610b3c74d",
+        "createdAt": "2026-09-14T11:59:14.319Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.2",
+        "title": "一些修复和优化",
+        "body": "·优化了关于和版本声明\n·优化了社团抽取藏品概率功能\n~恭喜你找到了彩蛋~",
+        "updatedAt": "2026-10-02T12:30:08.178Z",
+        "id": "ea6414c0-b5ab-434b-80df-740612a8cd00",
+        "createdAt": "2026-10-02T12:25:30.830Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.3",
+        "title": "多了些管理端功能和客户端外观",
+        "body": "·增加了暗色模式\n·增加了版本说明\n~绞尽脑汁中......~",
+        "updatedAt": "2026-10-02T12:37:05.287Z",
+        "id": "4d649c31-87f9-4c50-97f1-e64c423a4164",
+        "createdAt": "2026-10-02T12:25:35.102Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.4",
+        "title": "管理端功能增加",
+        "body": "·增加了管理员身份\n·增加了用户管理和封禁功能\n~有点感觉管理端比客户端还要费劲~",
+        "updatedAt": "2026-10-02T12:28:53.530Z",
+        "id": "f7edf9ef-ac63-4a2b-9805-36afa27b6400",
+        "createdAt": "2026-10-02T12:25:38.078Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.5",
+        "title": "一些修复和优化",
+        "body": "·优化了版本声明系统\n·增加了新的风格\n~力竭喽~",
+        "updatedAt": "2026-10-02T12:29:45.450Z",
+        "id": "03f45ec3-32dd-4d48-a2c5-6460cf224b30",
+        "createdAt": "2026-10-02T12:25:40.874Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.6",
+        "title": "安全性补丁",
+        "body": "·优化了备份系统\n·增加了管理员两步认证功能\n~不要想着去试管理端密码哦~",
+        "updatedAt": "2026-10-02T12:31:42.920Z",
+        "id": "06aa8909-c98a-4b81-99b6-0f4c800637d5",
+        "createdAt": "2026-10-02T12:25:44.156Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.7",
+        "title": "又是一些优化",
+        "body": "·一些常规的优化\n~呃没错就是一些优化~",
+        "updatedAt": "2026-10-02T12:36:39.745Z",
+        "id": "e1ebe4ec-7d5c-4451-b94e-d203917394db",
+        "createdAt": "2026-10-02T12:25:46.870Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.8",
+        "title": "功能增加",
+        "body": "·增加了客户端注册开关\n~开关服是这样的~",
+        "updatedAt": "2026-10-02T12:34:01.133Z",
+        "id": "1b09e958-e74c-4610-af1b-10f83317c2c1",
+        "createdAt": "2026-10-02T12:25:50.053Z"
+      },
+      {
+        "name": "月圆之夜",
+        "englishName": "Clubnight",
+        "number": "0.0.9",
+        "title": "最后一个测试版",
+        "body": "·优化了管理员自定义功能\n·优化了服务器状态显示\n·项目可行性测试\n·撰写了版本说明\n~希望一切顺利~",
+        "updatedAt": "2026-10-02T12:36:17.088Z",
+        "id": "add4f390-d7f0-432e-8cee-85247863d55d",
+        "createdAt": "2026-10-02T12:25:52.139Z"
+      }
+    ],
+    "clientStyle": "vampire-wolf"
+  },
+  "notifications": [
+    {
+      "id": "89ceffbc-09d3-49be-8497-50d33e0f56a5",
+      "title": "测试",
+      "body": "这是一条测试通知",
+      "createdAt": "2026-09-14T11:47:39.085Z",
+      "splash": false
+    }
+  ],
+  "settings": {
+    "clientRegistrationEnabled": false
+  },
+  "adminRoles": [
+    {
+      "id": "e4b22403-ed93-44fd-8bc5-e650d787a793",
+      "name": "工程师管理员",
+      "permissions": [
+        "dashboard",
+        "content:write",
+        "profile:write"
+      ]
+    }
+  ]
+}
