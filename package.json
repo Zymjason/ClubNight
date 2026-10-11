@@ -1,0 +1,13 @@
+{
+  "name": "clubnight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clubnight server",
+  "main": "Server/server.js",
+  "scripts": {
+    "start": "node Server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
