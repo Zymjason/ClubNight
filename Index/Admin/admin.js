@@ -61,6 +61,7 @@ function renderRateTotal() {
 }
 function renderRates() {
     const club = currentRateClub();
+    $('#equalizeRates').disabled = !club || rateRelics.length < 2;
     if (!club) {
         $('#rateList').innerHTML = '';
         $('#rateTotal').textContent = '总权重 0.0%';
@@ -103,6 +104,16 @@ function rebalanceRateControls(changedInput) {
     updateRatePresetStates();
 }
 $('#rateClub').addEventListener('change', renderRates);
+$('#equalizeRates').addEventListener('click', () => {
+    const inputs = [...document.querySelectorAll('#rateList input[data-relic-id]')];
+    const weights = distributeRateUnits(1000, inputs.map(input => input.dataset.relicId), {});
+    for (const input of inputs) {
+        input.value = (weights[input.dataset.relicId] / 10).toFixed(1);
+        input.closest('.rate-row').querySelector('output').textContent = `${input.value}%`;
+    }
+    renderRateTotal();
+    updateRatePresetStates();
+});
 $('#rateList').addEventListener('input', event => {
     const input = event.target.closest('input[data-relic-id]');
     if (input) rebalanceRateControls(input);
