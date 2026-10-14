@@ -53,11 +53,12 @@
       "rarity": "普通",
       "attack": 50,
       "defense": 50,
-      "critRate": 5,
-      "dodgeRate": 5,
+      "critRate": 1,
+      "dodgeRate": 2,
       "recovery": 8,
       "ability": "暂无特殊能力。",
-      "color": "cyan"
+      "color": "cyan",
+      "health": 0
     },
     {
       "id": "r1791192798679",
@@ -66,11 +67,12 @@
       "rarity": "普通",
       "attack": 50,
       "defense": 50,
-      "critRate": 5,
-      "dodgeRate": 5,
+      "critRate": 2,
+      "dodgeRate": 1,
       "recovery": 8,
       "ability": "暂无特殊能力。",
-      "color": "cyan"
+      "color": "cyan",
+      "health": 0
     },
     {
       "id": "r1791192854435",
@@ -79,11 +81,12 @@
       "rarity": "普通",
       "attack": 50,
       "defense": 50,
-      "critRate": 5,
-      "dodgeRate": 5,
+      "critRate": 3,
+      "dodgeRate": 2,
       "recovery": 8,
       "ability": "暂无特殊能力。",
-      "color": "cyan"
+      "color": "cyan",
+      "health": 0
     }
   ],
   "admins": [
@@ -106,18 +109,17 @@
   ],
   "users": [
     {
-      "id": "19f62d75-97a9-44a4-81bb-1712d759f4c4",
+      "id": "f739557c-603c-4e62-8182-c1292e9712df",
       "username": "test",
       "passwordHash": "ecd71870d1963316a97e3ac3408c9835ad8cf0f3c1bc703527c30265534f75ae",
-      "maxHealth": 100,
-      "health": 100,
+      "health": 10,
       "banned": false,
-      "createdAt": "2026-09-12T14:40:42.664Z"
+      "createdAt": "2026-10-14T11:34:17.045Z"
     }
   ],
   "draws": {
     "88fc3d92-2bf3-422c-bcee-b6687cc5c700": [],
-    "19f62d75-97a9-44a4-81bb-1712d759f4c4": []
+    "f739557c-603c-4e62-8182-c1292e9712df": []
   },
   "siteContent": {
     "about": {
